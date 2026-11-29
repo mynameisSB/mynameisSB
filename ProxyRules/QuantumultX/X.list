@@ -1,0 +1,8 @@
+# NAME: X
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated domain rules
+HOST-SUFFIX,x.com,X
+HOST-SUFFIX,twitter.com,X
+HOST-SUFFIX,twimg.com,X
+HOST-SUFFIX,t.co,X
