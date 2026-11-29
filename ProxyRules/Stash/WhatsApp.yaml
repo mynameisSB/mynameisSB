@@ -1,0 +1,8 @@
+# NAME: WhatsApp
+# SOURCE: ProxyRules/QuantumultX/WhatsApp.list
+# FORMAT: classical rule-provider payload
+payload:
+  - DOMAIN-SUFFIX,whatsapp.com
+  - DOMAIN-SUFFIX,whatsapp.net
+  - DOMAIN-SUFFIX,wa.me
+  - DOMAIN-SUFFIX,fbcdn.net
