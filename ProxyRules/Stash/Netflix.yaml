@@ -1,0 +1,11 @@
+# NAME: Netflix
+# SOURCE: ProxyRules/QuantumultX/Netflix.list
+# FORMAT: classical rule-provider payload
+payload:
+  - DOMAIN-SUFFIX,netflix.com
+  - DOMAIN-SUFFIX,netflix.net
+  - DOMAIN-SUFFIX,nflxvideo.net
+  - DOMAIN-SUFFIX,nflximg.net
+  - DOMAIN-SUFFIX,nflximg.com
+  - DOMAIN-SUFFIX,nflxext.com
+  - DOMAIN-SUFFIX,nflxso.net
