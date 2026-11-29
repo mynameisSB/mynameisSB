@@ -1,0 +1,8 @@
+# NAME: X
+# SOURCE: ProxyRules/QuantumultX/X.list
+# FORMAT: classical rule-provider payload
+payload:
+  - DOMAIN-SUFFIX,x.com
+  - DOMAIN-SUFFIX,twitter.com
+  - DOMAIN-SUFFIX,twimg.com
+  - DOMAIN-SUFFIX,t.co
