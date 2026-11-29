@@ -1,0 +1,7 @@
+# NAME: Notion
+# SOURCE: ProxyRules/QuantumultX/Notion.list
+# FORMAT: classical rule-provider payload
+payload:
+  - DOMAIN-SUFFIX,notion.so
+  - DOMAIN-SUFFIX,notion.site
+  - DOMAIN-SUFFIX,notion.com
