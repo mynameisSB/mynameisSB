@@ -21,3 +21,18 @@ AI、Google、Apple、Social、Messaging、Streaming、Music、Productivity、De
 - Existing legacy files at repository root: [Muse](../../QuantumultX/Muse.list), [Gemini](../../QuantumultX/Gemini.list).
 
 These are initial curated lists, not exhaustive endpoint inventories. Review traffic logs before adding additional domains; shared parent domains can affect other services.
+
+## Core service rules
+
+- [Google.list](./Google.list)
+- [Apple.list](./Apple.list)
+- [Telegram.list](./Telegram.list)
+- [YouTube.list](./YouTube.list)
+- [Netflix.list](./Netflix.list)
+- [Instagram.list](./Instagram.list)
+- [Facebook.list](./Facebook.list)
+- [GitHub.list](./GitHub.list)
+- [Discord.list](./Discord.list)
+- [Spotify.list](./Spotify.list)
+
+These are compact, independently curated domain-suffix lists, not copies of upstream full rule files. They intentionally omit large IP/CIDR inventories and many low-confidence auxiliary domains. Check actual traffic and client logs before relying on them for strict application separation.
