@@ -1,0 +1,7 @@
+# NAME: PayPal
+# SOURCE: ProxyRules/QuantumultX/PayPal.list
+# FORMAT: classical rule-provider payload
+payload:
+  - DOMAIN-SUFFIX,paypal.com
+  - DOMAIN-SUFFIX,paypalobjects.com
+  - DOMAIN-SUFFIX,paypal.me
