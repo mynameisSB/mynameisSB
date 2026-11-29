@@ -1,0 +1,5 @@
+# NAME: Notion
+# SOURCE: ProxyRules/QuantumultX/Notion.list
+DOMAIN-SUFFIX,notion.so,Notion
+DOMAIN-SUFFIX,notion.site,Notion
+DOMAIN-SUFFIX,notion.com,Notion
