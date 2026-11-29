@@ -1,0 +1,8 @@
+# NAME: Instagram
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated domain rules
+# NOTE: cdninstagram.com is Meta media infrastructure and may be shared with other Meta products.
+HOST-SUFFIX,instagram.com,Instagram
+HOST-SUFFIX,instagr.am,Instagram
+HOST-SUFFIX,cdninstagram.com,Instagram
