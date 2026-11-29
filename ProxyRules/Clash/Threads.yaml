@@ -1,0 +1,8 @@
+# NAME: Threads
+# SOURCE: ProxyRules/QuantumultX/Threads.list
+# FORMAT: classical rule-provider payload
+payload:
+  - DOMAIN-SUFFIX,threads.net
+  - DOMAIN-SUFFIX,threads.com
+  - DOMAIN-SUFFIX,cdninstagram.com
+  - DOMAIN-SUFFIX,facebook.com
