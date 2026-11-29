@@ -1,0 +1,8 @@
+# NAME: OneDrive
+# SOURCE: ProxyRules/QuantumultX/OneDrive.list
+# FORMAT: classical rule-provider payload
+payload:
+  - DOMAIN-SUFFIX,onedrive.com
+  - DOMAIN-SUFFIX,1drv.com
+  - DOMAIN-SUFFIX,1drv.ms
+  - DOMAIN-SUFFIX,sharepoint.com
