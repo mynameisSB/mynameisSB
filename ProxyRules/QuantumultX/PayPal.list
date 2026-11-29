@@ -1,0 +1,8 @@
+# NAME: PayPal
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated domain rules
+# NOTE: Payment and account-security traffic; avoid blocking these domains accidentally.
+HOST-SUFFIX,paypal.com,PayPal
+HOST-SUFFIX,paypalobjects.com,PayPal
+HOST-SUFFIX,paypal.me,PayPal
