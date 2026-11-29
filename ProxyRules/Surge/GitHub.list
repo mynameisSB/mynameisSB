@@ -1,0 +1,9 @@
+# NAME: GitHub
+# SOURCE: ProxyRules/QuantumultX/GitHub.list
+DOMAIN-SUFFIX,github.com,GitHub
+DOMAIN-SUFFIX,githubusercontent.com,GitHub
+DOMAIN-SUFFIX,githubassets.com,GitHub
+DOMAIN-SUFFIX,github.io,GitHub
+DOMAIN-SUFFIX,github.dev,GitHub
+DOMAIN-SUFFIX,ghcr.io,GitHub
+DOMAIN-SUFFIX,githubcopilot.com,GitHub
