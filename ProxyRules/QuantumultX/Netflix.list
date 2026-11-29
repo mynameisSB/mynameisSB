@@ -1,0 +1,12 @@
+# NAME: Netflix
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated domain rules
+# NOTE: This compact set does not include CDN IP ranges; regional playback and CDN behavior may vary.
+HOST-SUFFIX,netflix.com,Netflix
+HOST-SUFFIX,netflix.net,Netflix
+HOST-SUFFIX,nflxvideo.net,Netflix
+HOST-SUFFIX,nflximg.net,Netflix
+HOST-SUFFIX,nflximg.com,Netflix
+HOST-SUFFIX,nflxext.com,Netflix
+HOST-SUFFIX,nflxso.net,Netflix
