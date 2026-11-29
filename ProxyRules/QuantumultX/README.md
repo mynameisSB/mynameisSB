@@ -36,3 +36,15 @@ These are initial curated lists, not exhaustive endpoint inventories. Review tra
 - [Spotify.list](./Spotify.list)
 
 These are compact, independently curated domain-suffix lists, not copies of upstream full rule files. They intentionally omit large IP/CIDR inventories and many low-confidence auxiliary domains. Check actual traffic and client logs before relying on them for strict application separation.
+
+## More service rules
+
+- [WhatsApp.list](./WhatsApp.list)
+- [Threads.list](./Threads.list)
+- [X.list](./X.list)
+- [Microsoft.list](./Microsoft.list)
+- [OneDrive.list](./OneDrive.list)
+- [Notion.list](./Notion.list)
+- [PayPal.list](./PayPal.list)
+
+The rules above are compact domain selections. Meta and Microsoft products share some infrastructure, so app-level separation is not guaranteed by domain suffix rules alone.
