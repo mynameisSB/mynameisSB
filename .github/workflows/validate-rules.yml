@@ -1,0 +1,32 @@
+name: Validate proxy rules
+
+on:
+  push:
+    paths:
+      - "ProxyRules/**"
+      - "scripts/validate_rules.py"
+      - ".github/workflows/validate-rules.yml"
+  pull_request:
+    paths:
+      - "ProxyRules/**"
+      - "scripts/validate_rules.py"
+      - ".github/workflows/validate-rules.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install YAML parser
+        run: python -m pip install --disable-pip-version-check PyYAML
+      - name: Validate rule files
+        run: python scripts/validate_rules.py
