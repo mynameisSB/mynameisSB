@@ -37,6 +37,10 @@ AI、Google、Apple、社交、即时通讯、影音、音乐、办公、开发�
 - [Quantumult X Muse](../QuantumultX/Muse.list)
 - [Quantumult X Gemini](../QuantumultX/Gemini.list)
 
-## 状态说明
+## 当前进度
 
-当前提交建立项目规范与各平台入口；具体规则会按平台逐批导入、转换、去重和验证。目录说明不代表所有规则文件已经完成。
+- Quantumult X：已整理 ChatGPT、Claude、Google、Apple、Telegram、YouTube、Netflix、Instagram、Facebook、GitHub、Discord、Spotify、WhatsApp、Threads、X、Microsoft、OneDrive、Notion、PayPal 等精选规则；原有 Muse 与 Gemini 文件保留在仓库根目录旧路径。
+- Clash / Mihomo、Shadowrocket、Surge、Loon、Stash：上述服务规则已按各客户端格式转换并建立目录索引；AI 类 ChatGPT、Claude、Gemini、Muse 也已完成首批转换。
+- 当前跨平台规则以域名规则为主，不包含完整 IP/CIDR 库；尚未声称通过所有客户端实机测试。共享域名可能造成产品间交叉匹配，使用前应结合 DNS/连接日志验证。
+- 后续工作：补充中国大陆直连、广告与隐私、游戏等分类；完善来源记录、自动化格式检查与 Raw 订阅示例。
+
