@@ -1,0 +1,8 @@
+# NAME: Facebook
+# SOURCE: ProxyRules/QuantumultX/Facebook.list
+DOMAIN-SUFFIX,facebook.com,Facebook
+DOMAIN-SUFFIX,facebook.net,Facebook
+DOMAIN-SUFFIX,fb.com,Facebook
+DOMAIN-SUFFIX,fbcdn.net,Facebook
+DOMAIN-SUFFIX,fbsbx.com,Facebook
+DOMAIN-SUFFIX,meta.com,Facebook
