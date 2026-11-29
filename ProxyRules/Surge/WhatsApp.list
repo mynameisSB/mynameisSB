@@ -1,0 +1,6 @@
+# NAME: WhatsApp
+# SOURCE: ProxyRules/QuantumultX/WhatsApp.list
+DOMAIN-SUFFIX,whatsapp.com,WhatsApp
+DOMAIN-SUFFIX,whatsapp.net,WhatsApp
+DOMAIN-SUFFIX,wa.me,WhatsApp
+DOMAIN-SUFFIX,fbcdn.net,WhatsApp
