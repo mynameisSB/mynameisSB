@@ -1,0 +1,8 @@
+# NAME: Spotify
+# SOURCE: ProxyRules/QuantumultX/Spotify.list
+DOMAIN-SUFFIX,spotify.com,Spotify
+DOMAIN-SUFFIX,spotifycdn.com,Spotify
+DOMAIN-SUFFIX,spotifycdn.net,Spotify
+DOMAIN-SUFFIX,scdn.co,Spotify
+DOMAIN-SUFFIX,pscdn.co,Spotify
+DOMAIN-SUFFIX,spoti.fi,Spotify
