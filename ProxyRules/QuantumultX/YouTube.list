@@ -1,0 +1,11 @@
+# NAME: YouTube
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated domain rules
+# NOTE: googlevideo.com and ggpht.com are shared Google infrastructure and can affect other Google products.
+HOST-SUFFIX,youtube.com,YouTube
+HOST-SUFFIX,youtu.be,YouTube
+HOST-SUFFIX,youtube-nocookie.com,YouTube
+HOST-SUFFIX,googlevideo.com,YouTube
+HOST-SUFFIX,ytimg.com,YouTube
+HOST-SUFFIX,ggpht.com,YouTube
