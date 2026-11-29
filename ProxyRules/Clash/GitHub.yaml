@@ -1,0 +1,11 @@
+# NAME: GitHub
+# SOURCE: ProxyRules/QuantumultX/GitHub.list
+# FORMAT: classical rule-provider payload
+payload:
+  - DOMAIN-SUFFIX,github.com
+  - DOMAIN-SUFFIX,githubusercontent.com
+  - DOMAIN-SUFFIX,githubassets.com
+  - DOMAIN-SUFFIX,github.io
+  - DOMAIN-SUFFIX,github.dev
+  - DOMAIN-SUFFIX,ghcr.io
+  - DOMAIN-SUFFIX,githubcopilot.com
