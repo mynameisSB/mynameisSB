@@ -1,0 +1,11 @@
+# NAME: Telegram
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated domain rules
+# NOTE: This domain-only set does not include Telegram IP ranges; IP ranges change and should be maintained separately.
+HOST-SUFFIX,telegram.org,Telegram
+HOST-SUFFIX,telegram.me,Telegram
+HOST-SUFFIX,t.me,Telegram
+HOST-SUFFIX,telegra.ph,Telegram
+HOST-SUFFIX,telegram-cdn.org,Telegram
+HOST-SUFFIX,telegramdownload.com,Telegram
