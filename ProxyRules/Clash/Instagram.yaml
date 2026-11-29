@@ -1,0 +1,7 @@
+# NAME: Instagram
+# SOURCE: ProxyRules/QuantumultX/Instagram.list
+# FORMAT: classical rule-provider payload
+payload:
+  - DOMAIN-SUFFIX,instagram.com
+  - DOMAIN-SUFFIX,instagr.am
+  - DOMAIN-SUFFIX,cdninstagram.com
