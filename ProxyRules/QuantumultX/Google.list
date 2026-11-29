@@ -1,0 +1,12 @@
+# NAME: Google
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated core domains
+# SOURCE: Independently selected domain suffixes; see project source policy.
+# NOTE: This compact set is not a complete Google service inventory. Google domains are shared by Search, sign-in, APIs, Play and other products.
+HOST-SUFFIX,google.com,Google
+HOST-SUFFIX,googleapis.com,Google
+HOST-SUFFIX,gstatic.com,Google
+HOST-SUFFIX,googleusercontent.com,Google
+HOST-SUFFIX,googlevideo.com,Google
+HOST-SUFFIX,gvt1.com,Google
