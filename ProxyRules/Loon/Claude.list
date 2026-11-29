@@ -1,0 +1,5 @@
+# Claude rules | Generated from this repository's curated Quantumult X domain inventory
+# Updated: 2026-11-29
+# Note: Domain-only conversion; policy is Claude. Verify compatibility and routing behavior in your client.
+DOMAIN-SUFFIX,anthropic.com,Claude
+DOMAIN-SUFFIX,claude.ai,Claude
