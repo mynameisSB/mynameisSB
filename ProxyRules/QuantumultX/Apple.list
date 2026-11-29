@@ -1,0 +1,10 @@
+# NAME: Apple
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated core domains
+# NOTE: Broad Apple domains may include iCloud, App Store, device services and developer services. Use a dedicated category if you need finer routing.
+HOST-SUFFIX,apple.com,Apple
+HOST-SUFFIX,icloud.com,Apple
+HOST-SUFFIX,apple-cloudkit.com,Apple
+HOST-SUFFIX,mzstatic.com,Apple
+HOST-SUFFIX,aaplimg.com,Apple
