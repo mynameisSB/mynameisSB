@@ -1,0 +1,15 @@
+# Quantumult X
+
+Quantumult X 专用规则目录。规则使用 Quantumult X 支持的原生格式，和其他客户端文件分开维护。
+
+## 规则分类
+AI、Google、Apple、Social、Messaging、Streaming、Music、Productivity、Developer、Gaming、Payment、China、Advertising。
+
+## 现有规则
+- [Muse.list](../../QuantumultX/Muse.list)
+- [Gemini.list](../../QuantumultX/Gemini.list)
+
+这两份是仓库原有文件，暂时保留原路径，后续整理时再决定是否迁入本目录，避免旧订阅链接失效。
+
+## 规则格式
+使用 Quantumult X 原生规则语法；规则策略名由使用者在订阅配置中指定或按文件说明配置。发布前检查规则类型、字段数量和策略名称。
