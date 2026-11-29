@@ -1,0 +1,7 @@
+# NAME: Notion
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated domain rules
+HOST-SUFFIX,notion.so,Notion
+HOST-SUFFIX,notion.site,Notion
+HOST-SUFFIX,notion.com,Notion
