@@ -1,0 +1,6 @@
+# NAME: OneDrive
+# SOURCE: ProxyRules/QuantumultX/OneDrive.list
+DOMAIN-SUFFIX,onedrive.com,OneDrive
+DOMAIN-SUFFIX,1drv.com,OneDrive
+DOMAIN-SUFFIX,1drv.ms,OneDrive
+DOMAIN-SUFFIX,sharepoint.com,OneDrive
