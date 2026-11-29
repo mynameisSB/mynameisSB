@@ -1,0 +1,8 @@
+# ChatGPT rules | Generated from this repository's curated Quantumult X domain inventory
+# Updated: 2026-11-29
+# Note: Domain-only conversion; policy is ChatGPT. Verify compatibility and routing behavior in your client.
+DOMAIN,api.openai.com,ChatGPT
+DOMAIN-SUFFIX,chatgpt.com,ChatGPT
+DOMAIN-SUFFIX,openai.com,ChatGPT
+DOMAIN-SUFFIX,oaistatic.com,ChatGPT
+DOMAIN-SUFFIX,oaiusercontent.com,ChatGPT
