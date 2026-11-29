@@ -1,0 +1,12 @@
+# NAME: Claude
+# AUTHOR: mynameisSB
+# REPO: https://github.com/mynameisSB/mynameisSB
+# UPDATED: 2026-11-29
+# HOST: 0
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCE: Independently curated; service domains cross-checked against public service documentation and upstream rule references.
+# NOTE: Broad parent domains may match multiple Anthropic services, not only the Claude chat interface.
+
+HOST-SUFFIX,anthropic.com,Claude
+HOST-SUFFIX,claude.ai,Claude
