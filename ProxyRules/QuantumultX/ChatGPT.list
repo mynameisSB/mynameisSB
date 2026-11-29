@@ -1,0 +1,15 @@
+# NAME: ChatGPT
+# AUTHOR: mynameisSB
+# REPO: https://github.com/mynameisSB/mynameisSB
+# UPDATED: 2026-11-29
+# HOST: 1
+# HOST-SUFFIX: 4
+# TOTAL: 5
+# SOURCE: Independently curated; service domains cross-checked against public service documentation and upstream rule references.
+# NOTE: OpenAI domains may also serve API, login, static assets, and user-uploaded content. This is a routing rule, not an access-control list.
+
+HOST,api.openai.com,ChatGPT
+HOST-SUFFIX,chatgpt.com,ChatGPT
+HOST-SUFFIX,openai.com,ChatGPT
+HOST-SUFFIX,oaistatic.com,ChatGPT
+HOST-SUFFIX,oaiusercontent.com,ChatGPT
