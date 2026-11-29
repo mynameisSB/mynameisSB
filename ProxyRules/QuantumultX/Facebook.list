@@ -1,0 +1,11 @@
+# NAME: Facebook
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated core domains
+# NOTE: Meta domains may be shared by Facebook, Instagram, Threads, WhatsApp and other Meta services. Avoid assuming strict app-level separation.
+HOST-SUFFIX,facebook.com,Facebook
+HOST-SUFFIX,facebook.net,Facebook
+HOST-SUFFIX,fb.com,Facebook
+HOST-SUFFIX,fbcdn.net,Facebook
+HOST-SUFFIX,fbsbx.com,Facebook
+HOST-SUFFIX,meta.com,Facebook
