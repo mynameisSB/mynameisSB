@@ -1,0 +1,12 @@
+# NAME: Microsoft
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated core domains
+# NOTE: Broad Microsoft domains include Windows, Office, Azure, login and other services.
+HOST-SUFFIX,microsoft.com,Microsoft
+HOST-SUFFIX,microsoftonline.com,Microsoft
+HOST-SUFFIX,live.com,Microsoft
+HOST-SUFFIX,office.com,Microsoft
+HOST-SUFFIX,office.net,Microsoft
+HOST-SUFFIX,windows.net,Microsoft
+HOST-SUFFIX,msauth.net,Microsoft
