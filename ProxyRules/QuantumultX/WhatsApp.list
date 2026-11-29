@@ -1,0 +1,9 @@
+# NAME: WhatsApp
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated domain rules
+# NOTE: WhatsApp traffic may use Meta shared infrastructure; review actual DNS logs.
+HOST-SUFFIX,whatsapp.com,WhatsApp
+HOST-SUFFIX,whatsapp.net,WhatsApp
+HOST-SUFFIX,wa.me,WhatsApp
+HOST-SUFFIX,fbcdn.net,WhatsApp
