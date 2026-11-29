@@ -1,0 +1,8 @@
+# NAME: Discord
+# SOURCE: ProxyRules/QuantumultX/Discord.list
+DOMAIN-SUFFIX,discord.com,Discord
+DOMAIN-SUFFIX,discord.gg,Discord
+DOMAIN-SUFFIX,discordapp.com,Discord
+DOMAIN-SUFFIX,discordapp.net,Discord
+DOMAIN-SUFFIX,discord.media,Discord
+DOMAIN-SUFFIX,discordcdn.com,Discord
