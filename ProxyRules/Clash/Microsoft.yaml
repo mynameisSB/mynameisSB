@@ -1,0 +1,11 @@
+# NAME: Microsoft
+# SOURCE: ProxyRules/QuantumultX/Microsoft.list
+# FORMAT: classical rule-provider payload
+payload:
+  - DOMAIN-SUFFIX,microsoft.com
+  - DOMAIN-SUFFIX,microsoftonline.com
+  - DOMAIN-SUFFIX,live.com
+  - DOMAIN-SUFFIX,office.com
+  - DOMAIN-SUFFIX,office.net
+  - DOMAIN-SUFFIX,windows.net
+  - DOMAIN-SUFFIX,msauth.net
