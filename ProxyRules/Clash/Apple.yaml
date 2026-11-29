@@ -1,0 +1,9 @@
+# NAME: Apple
+# SOURCE: ProxyRules/QuantumultX/Apple.list
+# FORMAT: classical rule-provider payload
+payload:
+  - DOMAIN-SUFFIX,apple.com
+  - DOMAIN-SUFFIX,icloud.com
+  - DOMAIN-SUFFIX,apple-cloudkit.com
+  - DOMAIN-SUFFIX,mzstatic.com
+  - DOMAIN-SUFFIX,aaplimg.com
