@@ -1,0 +1,6 @@
+# NAME: Threads
+# SOURCE: ProxyRules/QuantumultX/Threads.list
+DOMAIN-SUFFIX,threads.net,Threads
+DOMAIN-SUFFIX,threads.com,Threads
+DOMAIN-SUFFIX,cdninstagram.com,Threads
+DOMAIN-SUFFIX,facebook.com,Threads
