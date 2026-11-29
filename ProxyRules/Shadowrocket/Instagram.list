@@ -1,0 +1,5 @@
+# NAME: Instagram
+# SOURCE: ProxyRules/QuantumultX/Instagram.list
+DOMAIN-SUFFIX,instagram.com,Instagram
+DOMAIN-SUFFIX,instagr.am,Instagram
+DOMAIN-SUFFIX,cdninstagram.com,Instagram
