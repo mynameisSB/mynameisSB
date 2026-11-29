@@ -13,3 +13,11 @@ AI、Google、Apple、Social、Messaging、Streaming、Music、Productivity、De
 
 ## 规则格式
 使用 Quantumult X 原生规则语法；规则策略名由使用者在订阅配置中指定或按文件说明配置。发布前检查规则类型、字段数量和策略名称。
+
+## First published rules
+
+- [ChatGPT.list](./ChatGPT.list) — OpenAI web, API, static assets and user-content domains.
+- [Claude.list](./Claude.list) — Claude and Anthropic parent domains.
+- Existing legacy files at repository root: [Muse](../../QuantumultX/Muse.list), [Gemini](../../QuantumultX/Gemini.list).
+
+These are initial curated lists, not exhaustive endpoint inventories. Review traffic logs before adding additional domains; shared parent domains can affect other services.
