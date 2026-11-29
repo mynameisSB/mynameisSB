@@ -1,0 +1,9 @@
+# NAME: Threads
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated domain rules
+# NOTE: Threads relies on shared Meta infrastructure; these rules cannot isolate every Threads request from Instagram/Facebook.
+HOST-SUFFIX,threads.net,Threads
+HOST-SUFFIX,threads.com,Threads
+HOST-SUFFIX,cdninstagram.com,Threads
+HOST-SUFFIX,facebook.com,Threads
