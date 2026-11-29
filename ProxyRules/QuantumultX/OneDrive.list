@@ -1,0 +1,9 @@
+# NAME: OneDrive
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated domain rules
+# NOTE: Some endpoints are shared with Microsoft 365 and SharePoint.
+HOST-SUFFIX,onedrive.com,OneDrive
+HOST-SUFFIX,1drv.com,OneDrive
+HOST-SUFFIX,1drv.ms,OneDrive
+HOST-SUFFIX,sharepoint.com,OneDrive
