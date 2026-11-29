@@ -1,0 +1,7 @@
+# NAME: Apple
+# SOURCE: ProxyRules/QuantumultX/Apple.list
+DOMAIN-SUFFIX,apple.com,Apple
+DOMAIN-SUFFIX,icloud.com,Apple
+DOMAIN-SUFFIX,apple-cloudkit.com,Apple
+DOMAIN-SUFFIX,mzstatic.com,Apple
+DOMAIN-SUFFIX,aaplimg.com,Apple
