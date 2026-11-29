@@ -1,0 +1,9 @@
+# NAME: Microsoft
+# SOURCE: ProxyRules/QuantumultX/Microsoft.list
+DOMAIN-SUFFIX,microsoft.com,Microsoft
+DOMAIN-SUFFIX,microsoftonline.com,Microsoft
+DOMAIN-SUFFIX,live.com,Microsoft
+DOMAIN-SUFFIX,office.com,Microsoft
+DOMAIN-SUFFIX,office.net,Microsoft
+DOMAIN-SUFFIX,windows.net,Microsoft
+DOMAIN-SUFFIX,msauth.net,Microsoft
