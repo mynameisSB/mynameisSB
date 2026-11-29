@@ -37,6 +37,14 @@ AI、Google、Apple、社交、即时通讯、影音、音乐、办公、开发�
 - [Quantumult X Muse](../QuantumultX/Muse.list)
 - [Quantumult X Gemini](../QuantumultX/Gemini.list)
 
+## 订阅入口与自动检查
+
+- [全部客户端 Raw 订阅链接](./SUBSCRIPTIONS.md)
+- [规则格式检查脚本](../scripts/validate_rules.py)
+- [GitHub Actions 自动检查](../.github/workflows/validate-rules.yml)
+
+每次修改规则目录或检查脚本时，GitHub Actions 会自动检查规则格式、YAML 结构和文件内重复项；也可在 Actions 页面手动运行。自动检查通过不等于客户端实机兼容性测试通过。
+
 ## 当前进度
 
 - Quantumult X：已整理 ChatGPT、Claude、Google、Apple、Telegram、YouTube、Netflix、Instagram、Facebook、GitHub、Discord、Spotify、WhatsApp、Threads、X、Microsoft、OneDrive、Notion、PayPal 等精选规则；原有 Muse 与 Gemini 文件保留在仓库根目录旧路径。
