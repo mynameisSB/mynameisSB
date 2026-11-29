@@ -1,0 +1,10 @@
+# NAME: Spotify
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated core domains
+HOST-SUFFIX,spotify.com,Spotify
+HOST-SUFFIX,spotifycdn.com,Spotify
+HOST-SUFFIX,spotifycdn.net,Spotify
+HOST-SUFFIX,scdn.co,Spotify
+HOST-SUFFIX,pscdn.co,Spotify
+HOST-SUFFIX,spoti.fi,Spotify
