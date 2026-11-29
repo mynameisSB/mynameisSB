@@ -1,0 +1,12 @@
+# NAME: GitHub
+# AUTHOR: mynameisSB
+# UPDATED: 2026-11-29
+# TYPE: Curated core domains
+# NOTE: Includes GitHub hosting, assets, packages and Copilot-related domains.
+HOST-SUFFIX,github.com,GitHub
+HOST-SUFFIX,githubusercontent.com,GitHub
+HOST-SUFFIX,githubassets.com,GitHub
+HOST-SUFFIX,github.io,GitHub
+HOST-SUFFIX,github.dev,GitHub
+HOST-SUFFIX,ghcr.io,GitHub
+HOST-SUFFIX,githubcopilot.com,GitHub
