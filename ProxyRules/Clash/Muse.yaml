@@ -1,0 +1,14 @@
+# Muse | Clash classical rule provider
+# Updated: 2026-11-29
+# Domain-only rules converted from this repository's curated inventory.
+# Example provider reference is documented in the platform README.
+payload:
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,facebook.com
+  - DOMAIN-SUFFIX,facebook.net
+  - DOMAIN-SUFFIX,fb.com
+  - DOMAIN-SUFFIX,fbcdn.net
