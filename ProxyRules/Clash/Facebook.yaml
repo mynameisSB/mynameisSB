@@ -1,0 +1,10 @@
+# NAME: Facebook
+# SOURCE: ProxyRules/QuantumultX/Facebook.list
+# FORMAT: classical rule-provider payload
+payload:
+  - DOMAIN-SUFFIX,facebook.com
+  - DOMAIN-SUFFIX,facebook.net
+  - DOMAIN-SUFFIX,fb.com
+  - DOMAIN-SUFFIX,fbcdn.net
+  - DOMAIN-SUFFIX,fbsbx.com
+  - DOMAIN-SUFFIX,meta.com
