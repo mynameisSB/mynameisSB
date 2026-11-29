@@ -3,11 +3,10 @@
 # REPO: https://github.com/mynameisSB/mynameisSB
 # UPDATED: 2026-11-29
 # HOST: 2
-# HOST-SUFFIX: 2
-# TOTAL: 4
-# NOTE: Focused Gemini rules. Google sign-in and shared Google infrastructure may also serve other Google products.
+# HOST-SUFFIX: 1
+# TOTAL: 3
+# NOTE: Focused Gemini rules. The Google sign-in host is shared with other Google products. The API host is mainly relevant to Gemini API traffic; actual app connections should be verified in Quantumult X network activity.
 
 HOST,accounts.google.com,Gemini
+HOST,generativelanguage.googleapis.com,Gemini
 HOST-SUFFIX,gemini.google.com,Gemini
-HOST-SUFFIX,generativelanguage.googleapis.com,Gemini
-HOST-SUFFIX,googleapis.com,Gemini
