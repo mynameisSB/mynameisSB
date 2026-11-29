@@ -1,0 +1,8 @@
+# NAME: Telegram
+# SOURCE: ProxyRules/QuantumultX/Telegram.list
+DOMAIN-SUFFIX,telegram.org,Telegram
+DOMAIN-SUFFIX,telegram.me,Telegram
+DOMAIN-SUFFIX,t.me,Telegram
+DOMAIN-SUFFIX,telegra.ph,Telegram
+DOMAIN-SUFFIX,telegram-cdn.org,Telegram
+DOMAIN-SUFFIX,telegramdownload.com,Telegram
