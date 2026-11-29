@@ -1,0 +1,6 @@
+# Gemini rules | Generated from this repository's curated Quantumult X domain inventory
+# Updated: 2026-11-29
+# Note: Domain-only conversion; policy is Gemini. Verify compatibility and routing behavior in your client.
+DOMAIN,accounts.google.com,Gemini
+DOMAIN,generativelanguage.googleapis.com,Gemini
+DOMAIN-SUFFIX,gemini.google.com,Gemini
