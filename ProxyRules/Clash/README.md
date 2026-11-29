@@ -16,3 +16,30 @@ AI、Google、Apple、Social、Messaging、Streaming、Music、Productivity、De
 - [Muse.yaml](./Muse.yaml)
 
 The files above contain domain-only rules converted from the curated inventory in the Quantumult X directory. They do not include IP ranges, user-agent rules, or all service endpoints. Policy names such as `ChatGPT`, `Claude`, `Gemini`, and `Muse` must correspond to policies/groups configured in your client.
+
+
+## Curated rule-provider files
+
+- [ChatGPT.yaml](./ChatGPT.yaml)
+- [Claude.yaml](./Claude.yaml)
+- [Gemini.yaml](./Gemini.yaml)
+- [Muse.yaml](./Muse.yaml)
+- [Google.yaml](./Google.yaml)
+- [Apple.yaml](./Apple.yaml)
+- [Telegram.yaml](./Telegram.yaml)
+- [YouTube.yaml](./YouTube.yaml)
+- [Netflix.yaml](./Netflix.yaml)
+- [Instagram.yaml](./Instagram.yaml)
+- [Facebook.yaml](./Facebook.yaml)
+- [GitHub.yaml](./GitHub.yaml)
+- [Discord.yaml](./Discord.yaml)
+- [Spotify.yaml](./Spotify.yaml)
+- [WhatsApp.yaml](./WhatsApp.yaml)
+- [Threads.yaml](./Threads.yaml)
+- [X.yaml](./X.yaml)
+- [Microsoft.yaml](./Microsoft.yaml)
+- [OneDrive.yaml](./OneDrive.yaml)
+- [Notion.yaml](./Notion.yaml)
+- [PayPal.yaml](./PayPal.yaml)
+
+These are domain-only rules converted from the curated Quantumult X inventory. Clash/Stash YAML files use a classical `payload` format; list files use typed domain rules with the matching policy name. They do not include IP ranges or guarantee complete endpoint coverage. Shared infrastructure (especially Google and Meta domains) can overlap across products. Confirm policy/group names in your client before use.
