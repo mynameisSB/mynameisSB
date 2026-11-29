@@ -1,0 +1,10 @@
+# ChatGPT | Clash classical rule provider
+# Updated: 2026-11-29
+# Domain-only rules converted from this repository's curated inventory.
+# Example provider reference is documented in the platform README.
+payload:
+  - DOMAIN,api.openai.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaiusercontent.com
