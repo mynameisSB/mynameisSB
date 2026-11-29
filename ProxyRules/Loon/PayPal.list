@@ -1,0 +1,5 @@
+# NAME: PayPal
+# SOURCE: ProxyRules/QuantumultX/PayPal.list
+DOMAIN-SUFFIX,paypal.com,PayPal
+DOMAIN-SUFFIX,paypalobjects.com,PayPal
+DOMAIN-SUFFIX,paypal.me,PayPal
